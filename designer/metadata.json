@@ -1,0 +1,5 @@
+{
+  "name": "Microfluidic Plasma Separator AI Designer",
+  "description": "An AI-powered application to design, optimize, and analyze microfluidic devices for plasma separation, inspired by the principles of dialysis. It uses a surrogate model to rapidly find optimal geometric parameters and provides AI-generated insights into the design's performance and rationale.",
+  "requestFramePermissions": []
+}
