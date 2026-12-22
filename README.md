@@ -1,5 +1,22 @@
 # AI-Driven Microfluidic Plasma Separator & Deep Learning Surrogate Optimizer
 
+<!-- STANDARDS_BADGES_START -->
+[![CodeQL](https://github.com/Runtime-Slayers/ai-microfluidic-plasma-separator/actions/workflows/codeql.yml/badge.svg)](https://github.com/Runtime-Slayers/ai-microfluidic-plasma-separator/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/ai-microfluidic-plasma-separator/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/ai-microfluidic-plasma-separator)
+[![fair-software.eu (3/5)](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B%20%20%E2%97%8F%20%20%E2%97%8B-yellow)](https://fair-software.eu)
+[![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/ai-microfluidic-plasma-separator)](https://api.reuse.software/info/github.com/Runtime-Slayers/ai-microfluidic-plasma-separator)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Runtime-Slayers/ai-microfluidic-plasma-separator/blob/main/notebooks/ml_surrogate_optimization.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Runtime-Slayers/ai-microfluidic-plasma-separator/HEAD)
+<!-- ZENODO_DOI_BADGE -->
+<!-- SWHID_BADGE -->
+<!-- RRID_BADGE -->
+<!-- BIOTOOLS_BADGE -->
+<!-- OSF_BADGE -->
+<!-- OPENSSF_BEST_PRACTICES_BADGE -->
+<!-- READTHEDOCS_BADGE -->
+<!-- PREPRINT_OR_JOSS_BADGE -->
+<!-- STANDARDS_BADGES_END -->
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg)](requirements.txt)
 [![React: 19](https://img.shields.io/badge/React-19-cyan.svg)](designer/package.json)
